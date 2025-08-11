@@ -1,0 +1,111 @@
+{
+  "id" : "testo",
+  "metainfo" : {
+    "label" : "testo",
+    "autoLayout" : false,
+    "version" : 1,
+    "configuration" : {
+      "schema" : {
+        "type" : "record",
+        "fields" : [ ]
+      }
+    },
+    "schedule" : {
+      "cron" : "* 0 2 * * * *",
+      "timeZone" : "GMT",
+      "emailOnSuccess" : false,
+      "emailOnFailure" : false,
+      "emailOnStart" : false,
+      "emails" : [ "email@gmail.com" ],
+      "enabled" : false
+    },
+    "sensorSchedule" : {
+      "enabled" : false,
+      "isDefaultView" : false,
+      "triggers" : { }
+    },
+    "isTranspiledPipeline" : false
+  },
+  "processes" : {
+    "g-Gk0-X4_J4tXU14U8mUf$$205jQWBzRhGot63CBSYBK" : {
+      "id" : "g-Gk0-X4_J4tXU14U8mUf$$205jQWBzRhGot63CBSYBK",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "124",
+        "x" : -640,
+        "y" : -240,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "124",
+          "sourceType" : "Source",
+          "sourceName" : "prophecy_databricks_qa.qa_test_dataset",
+          "alias" : ""
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "-UnFfRIbAQLw90aLv59G4$$JWz9g-348d9vjEIbTdA7V",
+          "slug" : "in"
+        } ],
+        "outputs" : [ {
+          "id" : "-YbQl242QRYfLE2k4ceIj$$y5dw7-twGpC7RBOHqIi6Z",
+          "schema" : {
+            "entityType" : "",
+            "providerType" : "bigquery",
+            "fields" : [ {
+              "name" : "id",
+              "dataType" : {
+                "type" : "Integer"
+              }
+            }, {
+              "name" : "name",
+              "dataType" : {
+                "type" : "String"
+              }
+            }, {
+              "name" : "city",
+              "dataType" : {
+                "type" : "String"
+              }
+            } ]
+          },
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "qyiD9l7dUluSYa4IRTGjA$$0GQ5TRT36Jvk1gKeWTSVK" : {
+      "id" : "qyiD9l7dUluSYa4IRTGjA$$0GQ5TRT36Jvk1gKeWTSVK",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "a_retest_insert",
+        "x" : -500,
+        "y" : -240,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "a_retest_insert",
+          "sourceType" : "Source",
+          "sourceName" : "prophecy_databricks_qa.qa_test_dataset",
+          "alias" : ""
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "sx5gNSVIgogTuzuYI1TUO$$j5Q0MIpIzsbFn8c2-kAFH",
+          "slug" : "in"
+        } ],
+        "outputs" : [ {
+          "id" : "SF7XL_6ytX-3k5yeK0ulB$$1RRK7bIu9xY1InIP9tKXF",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    }
+  },
+  "connections" : [ ],
+  "component" : "Pipeline"
+}

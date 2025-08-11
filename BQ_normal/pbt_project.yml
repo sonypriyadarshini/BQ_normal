@@ -1,0 +1,136 @@
+name: BQ_normal
+description: ''
+version: 0.0.1
+author: sony@prophecy.io
+language: sql
+buildSystem: ''
+buildSystemDetails: null
+pipelines: {}
+datasets: {}
+templates: {}
+jobs: {}
+gemContainer:
+  languageVersion: ''
+  gemLibsVersion: ''
+  gems: {}
+  dependencies: null
+functions:
+  author: null
+  createdAt: '2025-08-11 09:50:35'
+  udfs: {}
+  udafs: {}
+  expressions: {}
+  airflowFunctions: {}
+  businessRules: {}
+subgraphs: {}
+sqlModels: {}
+sqlSnapshots: {}
+sqlTests: {}
+sqlMacros:
+  .prophecy/metadata/sqlmacros/generate_schema_name:
+    name: generate_schema_name
+    macroType: expression
+    description: null
+    author: sony@prophecy.io
+    files:
+    - macros/generate_schema_name.sql
+    - .prophecy/ide/macros/generate_schema_name.json
+    createdAt: '2025-08-11 09:50:49'
+  .prophecy/metadata/sqlmacros/prophecy_tmp_source:
+    name: prophecy_tmp_source
+    macroType: expression
+    description: null
+    author: sony@prophecy.io
+    files:
+    - macros/prophecy_tmp_source.sql
+    createdAt: '2025-08-11 09:51:06'
+sqlSeeds: {}
+sqlSources:
+  .prophecy/metadata/sqlsources/prophecy_databricks_qa_qa_test_dataset:
+    name: prophecy_databricks_qa.qa_test_dataset
+    description: null
+    author: sony@prophecy.io
+    files:
+    - prophecy-sources/sources.yml
+    createdAt: '2025-08-11 09:51:34'
+    tables:
+    - name: '124'
+      schema:
+        entityType: ''
+        providerType: bigquery
+        fields:
+        - name: id
+          dataType:
+            type: Integer
+        - name: name
+          dataType:
+            type: String
+        - name: city
+          dataType:
+            type: String
+      description: null
+      author: sony@prophecy.io
+      createdAt: '2025-08-11 09:51:34'
+      tableType: table
+    - name: a_retest_insert
+      schema:
+        entityType: ''
+        providerType: bigquery
+        fields:
+        - name: sample_date
+          dataType:
+            type: Date
+        - name: sample_timestamp
+          dataType:
+            type: Timestamp
+        - name: sample_datetime
+          dataType:
+            type: Timestamp
+        - name: sample_int
+          dataType:
+            type: Integer
+        - name: sample_float
+          dataType:
+            type: Float
+        - name: sample_string
+          dataType:
+            type: String
+        - name: sample_bool
+          dataType:
+            type: Boolean
+        - name: sample_numeric
+          dataType:
+            type: Numeric
+        - name: sample_bignumeric
+          dataType:
+            type: BigNumeric
+        - name: sample_bytes
+          dataType:
+            type: Bytes
+      description: null
+      author: sony@prophecy.io
+      createdAt: '2025-08-11 09:51:52'
+      tableType: table
+sqlUnreferencedSources: {}
+sqlPipeline:
+  name: sqlPipeline
+  description: null
+  author: sony@prophecy.io
+  createdAt: '2025-08-11 09:50:35'
+dependencies: []
+projectDependencies: {}
+flags:
+  shouldAddDefaultDependenciesIfAbsent: false
+pipelineConfigurations: {}
+projectConfigurations: {}
+sqlOrchestratorPipelines:
+  .prophecy/metadata/sqlorchestratorpipeline/testo:
+    name: testo
+    schema: null
+    description: null
+    author: sony@prophecy.io
+    files:
+    - .prophecy/ide/pipelines/testo.json
+    - pipelines/testo.py
+    createdAt: '2025-08-11 09:51:06'
+sqlBusinessApps: {}
